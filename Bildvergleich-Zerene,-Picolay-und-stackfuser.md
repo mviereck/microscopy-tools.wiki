@@ -32,3 +32,6 @@
 ### enfuse
 Detailreichstes Einzelergebnis aus einer Reihe mit unterschiedlichen Parametern
 ![enfuse](https://github.com/mviereck/microscopy-tools/blob/images/np.test7.fuse17.jpg)
+
+### imfuse
+![imfuse](https://raw.githubusercontent.com/mviereck/microscopy-tools/images/imfuse.statistic.maximum.7.m5.20-06-01.png)
