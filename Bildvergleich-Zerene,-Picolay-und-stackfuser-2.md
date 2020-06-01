@@ -1,5 +1,9 @@
 # stackfuser
 ![stackfuser](https://raw.githubusercontent.com/mviereck/microscopy-tools/images/project.2020-03-04.st_0003b.fuse.median.jpg)
+
+# imfuse
+![imfuse](https://raw.githubusercontent.com/mviereck/microscopy-tools/images/imfuse.statistic.standarddeviation.7.m1.20-06-01.png)
+
 # Zerene
 DMap Percentile 10%
 
