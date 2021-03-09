@@ -11,8 +11,8 @@ Use already aligned stack images for `imfuse`.
 ## General recommendations
  - Run with `--cache` to allow faster test runs with different parameter sets.
  - Run `imfuse --cache --background=enfuse IMAGES` to get a reference `enfuse` result for comparision.
- - To fasten the process use a significant section of the image (crop all aligned images exactly in the same way). 
-   - To resize all aligned images is not a good idea, because radius and sigma of mask generators are working with real number of pixels. 
+ - To fasten the parameter finding process use a significant section of the image (crop all aligned images exactly in the same way). 
+   - To resize all aligned images is not a good idea, because radius and sigma of mask generators are working with real number of pixels. The parameters found for a resized image will not fit the original size.
    - `stackfuser` provides an interactive crop option.
  - Dark objects might give better results if the images are overexposed to get detail and contrast in dark areas. The final result can be darkened afterwards.
  - Important option `--less` is very slow. Check out the other options first without `--less` and add it finally.
