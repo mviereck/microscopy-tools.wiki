@@ -7,6 +7,9 @@ Use already aligned stack images for `imfuse`.
   ```
    - Option `-m` adjusts the magnification of the images. That normally makes sense for macroscopic stacks, but not for microscopic stacks.
    - `align_image_stack` can be incredibly slow with large numbers of images because it tries to compare all of them at once with a square effect of resource usage. `stackfuser` uses `align_image_stack` with an iterative workaround making it much faster.
+   - Check if the images are aligned well. It might help to increase the default number of control points from `-c 8` to a higher value like `-c 32`.
+   - Further hints for parameters of `align_image_stack`: https://photo.stackexchange.com/questions/83178/cannot-align-images-with-align-image-stack
+   - You can align the aligned images again as well.
 
 ## General recommendations
  - Run with `--cache` to allow faster test runs with different parameter sets.
@@ -14,6 +17,7 @@ Use already aligned stack images for `imfuse`.
  - To fasten the parameter finding process use a significant section of the image (crop all aligned images exactly in the same way). 
    - To resize all aligned images is not a good idea, because radius and sigma of mask generators are working with real number of pixels. The parameters found for a resized image will not fit the original size.
    - `stackfuser` provides an interactive crop option.
+   - To crop an image part manually see https://github.com/mviereck/microscopy-tools/issues/12#issuecomment-795434745
  - Dark objects might give better results if the images are overexposed to get detail and contrast in dark areas. The final result can be darkened afterwards.
  - Important option `--less` is very slow. Check out the other options first without `--less` and add it finally.
  - These options can be changed at low cost after a build with `--cache`:
