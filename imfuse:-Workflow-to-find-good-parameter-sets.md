@@ -3,7 +3,7 @@ Use already aligned stack images for `imfuse`.
 - `stackfuser` provides some options to align images.
 - For manual alignment with `align_image_stack`: A good parameter set is
   ```
-   align_image_stack -m -l -C --use-given-order IMAGES
+   align_image_stack -m -C --use-given-order IMAGES
   ```
    - Option `-m` adjusts the magnification of the images. That normally makes sense for macroscopic stacks, but not for microscopic stacks.
    - `align_image_stack` can be incredibly slow with large numbers of images because it tries to compare all of them at once with a square effect of resource usage. `stackfuser` uses `align_image_stack` with an iterative workaround making it much faster.
@@ -47,6 +47,7 @@ Try to find a brush size that shows enough detail and removes most of the noise.
 After finding an appropriate brush size / sigma, some low contrast areas will still show noise.
  - Check the percentual part of low contrast with option `--threshold`.
   - Default `--threshold=p50` cuts off areas with a contrast less significant than 50%. The transparent result gives you an idea where option `--finalblur` will take effect. Sometimes a value less than `50` is more appropriate.
+    - A colored background might be more helpful to assess the threshold effect than the default transparency. Add `--background=red`.
   - Proceed without `--threshold` after you found a value that removes noise without removing well done areas.
  - Try `--finalblur` to blur low contrast areas. Use the percent value you found wth `--threshold`, e.g. `--finalblur=p25`. Increase the blur if needed with `--finalblur=p25,s10`.
 
