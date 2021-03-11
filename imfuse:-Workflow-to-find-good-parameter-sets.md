@@ -38,7 +38,8 @@ Most mask generators take a sigma or radius as an argument. This can be seen lik
  - A thick brush also helps to close some gaps, e.g. inner areas of hairs.
  - A very thick brush, e.g. `--dog=s2` can cause an unsharp halo around foreground objects. It can also cause closed gaps between hairs where this is not desired.
 
-Try to find a brush size that shows enough detail and removes most of the noise.
+Try to find a brush size that shows enough detail and removes most of the noise. Increase sigma / brush size until moist of the noise in contrast rich areas is gone. Don't care for noise in bokeh yet.
+
  - You can combine multiple brush sizes to get the best from them, e.g. `--dog=s0.3 --dog=s1`. This will generate two masks and merge them together.
 
 ## Improve high contrast areas
