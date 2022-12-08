@@ -45,9 +45,13 @@ Each source image will be compared with its according mask to decide which parts
      - `--cutless` takes a percent value that you will need to adjust in most cases.
      - If the foreground objects are not complete, use a lower percent value for `--cutless`.
      - If undesired unsharp areas appear due to `--cutless`, use a higher percent value for `--cutless`.
- - The masks might have major gaps where no sharp edge was found.
-   - Use option `--cutwave` to get cut areas without gaps.
+ - The masks might have major gaps where no sharp edge was found. Also it might look rough.
+   - Use option `--cutwave` to soften the cut. This also closes some gaps.
+   - `--cutblur` softens the cut in another way than `--cutwave` and can also close some gaps.
  - Further `--cut*` options are available. The order matters. Always use `--cutless` first.
+   - Scissors: Options `--cutmorph=dilate`, `--cutthreshold` and `--cutmax` can serve as scissors to cut of borders or parts of the cut mask.
+     However, none of them works really great.
+     - Using `--cutbg` before preserves the cut off parts and creates a background image. 
 
 ## Step 5: Post processing the overall sharp image
 
