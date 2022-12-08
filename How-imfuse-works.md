@@ -33,6 +33,8 @@ The masks generated in step 2 are merged together into one mask.
    - If argument `w` is not given, the weights will be calculated automatically to give each mask the same weight.
  - The merged mask can be adjusted with the `--mask*` options.
    - The order of the `--mask*` option matters. Each one will process the result of the previous one.
+   - Examples:
+     - Reduce noise with `--maskmorph=smooth`
 
 ## Step 4: Generating the overall sharp image
 
