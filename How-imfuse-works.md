@@ -1,0 +1,41 @@
+# How imfuse works
+
+imfuse generates an overall sharp image from a stack of source images, where each source images is only partially sharp in focus.
+
+This page describes the general workflow of imfuse.
+
+The magic is all about generating masks that describe the desired areas of each single image that should contribute to the overall sharp result.
+
+## Step 1: Color space
+
+The color space in which the masks will be calculated. 
+ - Default color space is `CMYK`.
+ - Normally you don't need to adjust this.
+
+## Step 2: Basic mask generation
+
+imfuse provides a lot of options to generate masks from the source images.
+ - The order of the mask generating options does not matter.
+ - Most mask generating options detect sharp edges in the source images. The idea is that only areas in focus will show sharp edges.
+   - Most used by myself: `--statistic`, `--blur` with two sigma arguments, `--morphology`, `--wavelet`.
+   - Some mask generators accept arguments for radius, sigma or percent.
+     - Think of radius and sigma as of brush sizes.
+     - Low values for radius or sigma show more detail and cause noise.
+     - High values for radius or sigma show more contrast, less noise and less detail.
+     - Examples: `--statistic=r4`, `--blur=s1,S2`
+ - Some mask generating options provide color space channels or image comparisons.
+   - Often useful example: `--darkness=w10`
+
+## Step 3: Mask merging
+
+The masks generated in step 2 are merged together into one mask.
+ - The masks contribute to the merged mask according to their weight given mit argument `w`.
+   - If argument `w` is not given, the weights will be calculated automatically to give each mask the same weight.
+ - The merged mask can be adjusted with the `--mask*` options.
+   - The order of the `--mask*` option matters. Each one will process the result of the previous one.
+
+## Step 4: Generating the overall sharp image
+
+## Step 5: Post processing the overall sharp image
+
+## Step 6: Background image
