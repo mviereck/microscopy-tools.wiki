@@ -68,3 +68,8 @@ This step mostly serves to change the background to a nice bokeh.
    - Different and less invasive is `--finalblur2` that blurs low contrast areas more than strong contrast areas.
 
 ## Step 6: Background image
+
+You can create a background image on which the result image will be painted on.
+ - Some backgrounds of interest: `enfuse`, `--wave`, `wavedark`.
+ - Example: `--bg=enfuse`.
+ - You can as well use the background option only without all other steps.
