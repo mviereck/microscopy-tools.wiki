@@ -36,6 +36,17 @@ The masks generated in step 2 are merged together into one mask.
 
 ## Step 4: Generating the overall sharp image
 
+Each source image will be compared with its according mask to decide which parts of it will contribute to the overall sharp result image.
+
+ - There might be foreground objects that are superseded by strong background objects. 
+   - Use option `--cutless` to preserve foreground objects. 
+     - `--cutless` takes a percent value that you will need to adjust in most cases.
+     - If the foreground objects are not complete, use a lower percent value for `--cutless`.
+     - If undesired unsharp areas appear due to `--cutless`, use a higher percent value for `--cutless`.
+ - The masks might have major gaps where no sharp edge was found.
+   - Use option `--cutwave` to get cut areas without gaps.
+ - Further `--cut*` options are available. The order matters. Always use `--cutless` first.
+
 ## Step 5: Post processing the overall sharp image
 
 ## Step 6: Background image
