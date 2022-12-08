@@ -35,7 +35,8 @@ The masks generated in step 2 are merged together into one mask.
    - The order of the `--mask*` option matters. Each one will process the result of the previous one.
    - If you use some of `--maskblur`, `--maskwave` or `--maskstat`, use also `--masklevel` finally to stretch the mask to a 0..100% spectrum again. This helps in step 4 to have full range percent values.
    - Examples:
-     - Reduce noise with `--maskmorph=smooth`
+     - Reduce noise with `--maskmorph=smooth`.
+     - Enhance contrast and close gaps with `--maskblur`. However, this can strengthen noise, too. Maybe rather use `--cutblur` later.
 
 ## Step 4: Generating the overall sharp image
 
