@@ -50,12 +50,14 @@ Each source image will be compared with its according mask to decide which parts
 ## Step 5: Post processing the overall sharp image
 
 This step mostly serves to change the background to a nice bokeh.
-
- - The result might be partially transparent. You can turn off transparency with `--finalalpha=off`
- - You can make the result transparent according to the final mask (the maximum of all single masks).
+ - The `--final*` options base on a final mask that is generated as a maximum of all single masks.
+ - Some `--final*` options create transparency. 
+   - The result image might be already partially transparent.
+   - You can turn off transparency with `--finalalpha=off`.
+   - Transparent results can be painted on a background in step 6.
+ - You can make the result transparent according to the final mask.
    - `--finalalpha` will make weak areas very transparent, but strong areas less transparent.
-     - The result of `--finalalpha` can be painted on a background image in step 6.
- - You can cut off weak areas with `--finalthreshold`.
+ - You can cut off weak areas with `--finalthreshold`. The cut off areas will be transparent.
    - Adjust the percent argument until all and only weak areas are cut off.
    - Add a sigma argument for a soft cut border.
      - The result of `--finalthreshold` can be painted on a background image in step 6.
@@ -63,5 +65,6 @@ This step mostly serves to change the background to a nice bokeh.
    - Use a percent value to tell how much of weak area should be blurred. 
      - Find out a useful percent value with `--finalthreshold` and drop `--finalthreshold` afterwards.
    - Set a sigma argument for strength of blur.
+   - Different and less invasive is `--finalblur2` that blurs low contrast areas more than strong contrast areas.
 
 ## Step 6: Background image
