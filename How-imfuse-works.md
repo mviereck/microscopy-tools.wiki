@@ -33,6 +33,7 @@ The masks generated in step 2 are merged together into one mask.
    - If argument `w` is not given, the weights will be calculated automatically to give each mask the same weight.
  - The merged mask can be adjusted with the `--mask*` options.
    - The order of the `--mask*` option matters. Each one will process the result of the previous one.
+   - The `--mask*` options have default values that might be entirely useless depending on the overall setup.
    - If you use some of `--maskblur`, `--maskwave` or `--maskstat`, use also `--masklevel` finally to stretch the mask to a 0..100% spectrum again. This helps in step 4 to have full range percent values.
    - Examples:
      - Reduce noise with `--maskmorph=smooth`.
