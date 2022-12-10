@@ -6,10 +6,22 @@ This page describes the general workflow of imfuse.
 
 The magic is all about generating masks that describe the desired areas of each single image that should contribute to the overall sharp result.
 
+## Cache and preview
+
+ - In general I recommend to run imfuse with option `--cache`. 
+   - imfuse will store the generated mask files in cache folder `./cache.imfuse`. 
+   - In case you change options to optimize the results, imfuse will re-use the cache files where possible. This makes it faster.
+   - Remember to remove the cache folder once you are done. It can grow really big.
+   - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
+ - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
+ - Option `-W` will show the result image in image viewer `feh`.
+
+I almost always run imfuse with options `--cache -VW`.
+
 ## Step 1: Color space
 
 The color space in which the masks will be calculated. 
- - Default color space is `CMYK`.
+ - Default color space is `sRGB`.
  - Normally you don't need to adjust this.
 
 ## Step 2: Basic mask generation
