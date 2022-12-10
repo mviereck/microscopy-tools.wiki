@@ -14,3 +14,8 @@ Collection of some option sets that gave nice results on some stacks.
 ```
 --wavelet=p5 --maskwave=p50 --maskblur=s2 --maskstat=r6,Mean --maskmorph=r4,R4,Close --cutless=p7 --finalthreshold=s0,t5 --bg=enfuse
 ```
+### ant #4
+```
+--wavelet=p5 --darkness=w25 --maskwave=p2 --maskblur=s2 --masklevel=t5 --cutless=p14 --cutwave=p100 --cutmorph=r1,R1,Erode
+```
+![--wavelet=p5 --darkness=w25 --maskwave=p2 --maskblur=s2 --masklevel=t5 --cutless=p14 --cutwave=p100 --cutmorph=r1,R1,Erode](https://github.com/mviereck/microscopy-tools/blob/images/ant04.jpg?raw=true)
