@@ -1,7 +1,9 @@
 # Examples
 
 Collection of some option sets that gave nice results on some stacks.
- - Option `--cutless` often needs to be adjusted.
+ - Option `--cutless` needs to be adjusted for different stacks.
+ - The radius of `--cutmorph=r3,R1,Erode` often needs to be adjusted.
+ - Option `--darkness=w25` sometimes needs to be adjusted.
 
 ## ant
 
