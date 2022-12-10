@@ -4,13 +4,17 @@ Collection of some option sets that gave nice results on some stacks.
  - Option `--cutless` often needs to be adjusted.
 
 ## ant
-```
---wavelet=p5 --darkness=w25 --maskwave=p20 --maskblur=s2 --masklevel=t5 --cutless=p10 --cutwave=p100 --cutmorph=r2,R2,Erode
-```
 
+The following examples are fused from a stack of 60 single images. [Download cropped ant stack](https://github.com/mviereck/microscopy-tools/raw/master/stackexample_ant.7z)
+
+### ant 02
 ```
---wavelet=p5 --darkness=w25  --maskwave=p20 --maskblur=s2 --cutless=p12 --cutwave=100%
+--wavelet=p5 --darkness=w25 \
+--maskwave=p20 --maskblur=s2 --masklevel=t5 \
+--cutless=p10 --cutwave=p100 --cutmorph=r3,R1,Erode
 ```
+![--wavelet=p5 --darkness=w25 --maskwave=p20 --maskblur=s2 --masklevel=t5 --cutless=p10 --cutwave=p100 --cutmorph=r3,R1,Erode](https://github.com/mviereck/microscopy-tools/raw/images/ant02.jpg)
+
 ### ant 03
 ```
 --wavelet=p5 \
