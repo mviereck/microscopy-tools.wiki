@@ -15,6 +15,7 @@ The magic is all about generating masks that describe the desired areas of each 
    - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
+   - imfuse also generates a mask and a depth map for the result image that can be viewed in `feh`, too.
 
 I almost always run imfuse with options `--cache -VW`.
 
