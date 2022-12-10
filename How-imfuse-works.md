@@ -23,6 +23,7 @@ I almost always run imfuse with options `--cache -VW`.
 The color space in which the masks will be calculated. 
  - Default color space is `sRGB`.
  - Normally you don't need to adjust this.
+ - An interesting colorspace is `CMYK` that adds a black channel with effects similar to option `--darkness`.
 
 ## Step 2: Basic mask generation
 
