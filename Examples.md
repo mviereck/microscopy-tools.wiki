@@ -7,7 +7,12 @@ Collection of some option sets that gave nice results on some stacks.
 
 The following examples are fused from a stack of 60 single images. [Download cropped ant stack](https://github.com/mviereck/microscopy-tools/raw/master/stackexample_ant.7z)
 
-### ant 02
+### ant #1
+```
+--background=enfuse
+```
+![--background=enfuse](https://github.com/mviereck/microscopy-tools/raw/images/ant01.jpg)
+### ant #2
 ```
 --wavelet=p5 --darkness=w25 \
 --maskwave=p20 --maskblur=s2 --masklevel=t5 \
@@ -15,7 +20,7 @@ The following examples are fused from a stack of 60 single images. [Download cro
 ```
 ![--wavelet=p5 --darkness=w25 --maskwave=p20 --maskblur=s2 --masklevel=t5 --cutless=p10 --cutwave=p100 --cutmorph=r3,R1,Erode](https://github.com/mviereck/microscopy-tools/raw/images/ant02.jpg)
 
-### ant 03
+### ant #3
 ```
 --wavelet=p5 \
 --maskwave=p50 --maskblur=s2 --maskstat=r6,Mean --maskmorph=r4,R4,Close \
