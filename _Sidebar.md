@@ -1,3 +1,3 @@
  - [Home](https://github.com/mviereck/microscopy-tools/wiki)
  - [How imfuse works](https://github.com/mviereck/microscopy-tools/wiki/How-imfuse-works)
- - [Examples](https://github.com/mviereck/microscopy-tools/wiki/Examples)
+ - [Example: ant](https://github.com/mviereck/microscopy-tools/wiki/Example:-ant)
