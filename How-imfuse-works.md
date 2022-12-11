@@ -1,16 +1,13 @@
 # How imfuse works
 
 imfuse generates an overall sharp image from a stack of source images, where each source images is only partially sharp in focus.
-
-This page describes the general workflow of imfuse.
-
-The magic is all about generating masks that describe the desired areas of each single image that should contribute to the overall sharp result.
+ - This page describes the general workflow of imfuse.
+ - The magic is all about generating masks that describe the desired areas of each single image that should contribute to the overall sharp result.
 
 ## Cache and preview
 
- - In general I recommend to run imfuse with option `-C`, `--cache`. 
-   - imfuse will store the generated mask files in cache folder `./cache.imfuse`. 
-   - In case you change options to optimize the results, imfuse will re-use the cache files where possible. This makes it faster.
+ - Option `-C`, `--cache` stores the generated mask files in cache folder `./cache.imfuse`. 
+   - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
    - Remember to remove the cache folder once you are done. It can grow really big.
    - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
