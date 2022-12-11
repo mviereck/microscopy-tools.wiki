@@ -53,7 +53,11 @@ The following examples are fused from a stack of 60 single images. [Download cro
 ### ant #5
 ```
 --blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --darkness=w25 \
---maskmorph=r2,R2,Close --maskblur=s2 --masklevel=t5 --cutless=p20 \
---cutwave=p75 --cutblur=s2 --cutmorph=r3,R1,Erode \
---finalblur2=r10,t45
+--maskmorph=r2,R2,Close --maskblur=s2 --masklevel=t5 \
+--cutless=p20 --cutwave=p75 --cutblur=s2 --cutmorph=r3,R1,Erode \
+--finalblur2=r10,R1,t45
 ```
+![--blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --darkness=w25 \
+--maskmorph=r2,R2,Close --maskblur=s2 --masklevel=t5 \
+--cutless=p20 --cutwave=p75 --cutblur=s2 --cutmorph=r3,R1,Erode \
+--finalblur2=r10,R1,t45](https://github.com/mviereck/microscopy-tools/blob/images/ant05.jpg?raw=true)
