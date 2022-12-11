@@ -1,5 +1,13 @@
 # Example: Sloe bug
 
+## Sloe bug #1
+```
+--background=enfuse
+```
+![--background=enfuse](https://github.com/mviereck/microscopy-tools/blob/images/bug01.jpg?raw=true)
+
+------------------
+
 ## Sloe bug #2
 ```
 --wavelet=p5 --darkness=w25 \
