@@ -1,6 +1,6 @@
-# Examples
+# Example: ant
 
-Collection of some option sets that gave nice results on some stacks.
+Collection of some option sets that gave nice results on some stackshots of an ant that might be reused for other stackshots.
  - Option `--cutless` needs to be adjusted for different stacks.
  - The radius of `--cutmorph=r3,R1,Erode` often needs to be adjusted.
  - Option `--darkness=w25` sometimes needs to be adjusted.
