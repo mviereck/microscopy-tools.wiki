@@ -7,7 +7,7 @@ Collection of some option sets that gave nice results on some stacks.
 
 ## ant
 
-The following examples are fused from a stack of 60 single images. [Download cropped ant stack](https://github.com/mviereck/microscopy-tools/raw/master/stackexample_ant.7z)
+The following examples are fused from a stack of 60 single images. [Download cropped ant stack](https://github.com/mviereck/microscopy-tools/raw/images/stackexample_ant.7z)
 
 ### ant #1
 ```
