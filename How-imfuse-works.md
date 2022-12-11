@@ -8,16 +8,16 @@ The magic is all about generating masks that describe the desired areas of each 
 
 ## Cache and preview
 
- - In general I recommend to run imfuse with option `--cache`. 
+ - In general I recommend to run imfuse with option `-C`, `--cache`. 
    - imfuse will store the generated mask files in cache folder `./cache.imfuse`. 
    - In case you change options to optimize the results, imfuse will re-use the cache files where possible. This makes it faster.
    - Remember to remove the cache folder once you are done. It can grow really big.
    - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
-   - imfuse also generates a mask and a depth map for the result image that can be viewed in `feh`, too.
+ - Option `-X` additionally stores a mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
 
-I almost always run imfuse with options `--cache -VW`.
+I almost always run imfuse with options `-CVWX`.
 
 ## Step 1: Color space
 
