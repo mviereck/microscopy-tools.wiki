@@ -96,3 +96,24 @@ You can create a background image on which the result image will be painted on.
  - Some backgrounds of interest: `enfuse`, `wave`, `overlay`.
  - Example: `--bg=enfuse`.
  - You can as well use the background option only without all other steps.
+
+## Examples
+
+The [wiki](https://github.com/mviereck/microscopy-tools/wiki) contains some example stacks and results for different option sets.
+You might try out the shown option sets and adjust them to your own stackshot.
+ - Option `--cutless` needs to be adjusted for most stacks.
+ - The radius of `--cutmorph` often needs to be adjusted.
+ - Options `--darkness` `--saturation` sometimes need an adjusted weight.
+
+### Aligning
+For best results the stackshot source images need to be aligned.
+ - You can use tool `stackalign` to create a new folder with aligned source images.
+ - imfuse has an option `--align`. However, I recommend to rather use `stackalign` so you can use the aligned images later again.
+ - This needs tool [PetteriAimonen/focus-stack](https://github.com/PetteriAimonen/focus-stack).
+
+### Cropping
+It can take a lot of time to find the best option set.
+ - To speed this up, I recommend to work with a cropped part of the source images first.
+ - First run with option `--background=enfuse` to estimate which parts of the image might be difficult.
+ - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
+ - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
