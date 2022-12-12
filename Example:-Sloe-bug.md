@@ -1,5 +1,7 @@
 # Example: Sloe bug
 
+[Download link for source images](https://e1.pcloud.link/publink/show?code=XZTNMYZeIWzl6fcCshE0ArsitVn3fupaxK7)
+
 ## Sloe bug #1
 ```
 --background=enfuse
