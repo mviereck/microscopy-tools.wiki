@@ -10,9 +10,11 @@ imfuse generates an overall sharp image from a stack of source images, where eac
    - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
    - Remember to remove the cache folder once you are done. It can grow really big.
    - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
+   - The default file format to store in cache is `mpc`, that is optimized for fast writing and reading by ImageMagick.
+     However, it needs a lot of disk space. In case you run out of disk space, use slower but smaller compressed `tif` with option `--maskformat=tif`.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
- - Option `-X` additionally stores a mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
+ - Option `-X` additionally stores the final mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
 
 I almost always run imfuse with options `-CVWX`.
 
