@@ -3,6 +3,8 @@
 imfuse generates an overall sharp image from a stack of source images, where each source images is only partially sharp in focus.
  - This page describes the general workflow of imfuse.
  - The magic is all about generating masks that describe the desired areas of each single image that should contribute to the overall sharp result.
+ - Make sure the source images are [aligned](#aligning) and maybe [cropped](#cropping) first.
+ - Check out the [examples](#examples).
 
 ## Cache and preview
 
