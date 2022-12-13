@@ -89,6 +89,7 @@ This step mostly serves to change the background to a nice bokeh.
  - You can blur the background with `--finalblur`.
    - Use a percent value to tell how much of weak area should be blurred. 
      - Find out a useful percent value with `--finalthreshold` and drop `--finalthreshold` afterwards.
+       `--finalthreshold` helps here to see which areas will be blurred.
    - Set a sigma argument for strength of blur.
    - Different and less invasive is `--finalblur2` that blurs low contrast areas more than strong contrast areas.
 
@@ -106,6 +107,14 @@ You might try out the shown option sets and adjust them to your own stackshot.
  - Option `--cutless` needs to be adjusted for most stacks.
  - The radius of `--cutmorph` often needs to be adjusted.
  - Options `--darkness` `--saturation` sometimes need an adjusted weight.
+
+This option set proved to work well for several stackshots:
+```
+--blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --saturation=w25,level \
+--maskwave=p5 --maskstat=r6,Mean --masklevel=t5 \
+--cutless=p20 --cutwave=p75 --cutmorph=r3,R1,Erode
+```
+In some cases it makes sense to add `--finalblur` or `--finalblur2`. Sometimes `--darkness` is better than `--saturation`.
 
 ### Aligning
 For best results the stackshot source images need to be aligned.
