@@ -6,7 +6,21 @@ imfuse generates an overall sharp image from a stack of source images, where eac
  - Make sure the source images are [aligned](#aligning) and maybe [cropped](#cropping) first.
  - Check out the [examples](#examples).
 
-## Cache and preview
+## Preparation
+### Aligning
+For best results the stackshot source images need to be aligned.
+ - You can use tool `stackalign` to create a new folder with aligned source images.
+ - imfuse has an option `--align`. However, I recommend to rather use `stackalign` so you can use the aligned images later again.
+ - This needs tool [PetteriAimonen/focus-stack](https://github.com/PetteriAimonen/focus-stack).
+
+### Cropping
+It can take a lot of time to find the best option set.
+ - To speed this up, I recommend to work with a cropped part of the source images first.
+ - First run with option `--background=enfuse` to estimate which parts of the image might be difficult.
+ - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
+ - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
+
+## Step 0: Cache and preview
 
  - Option `-C`, `--cache` stores the generated mask files in cache folder `./cache.imfuse`. 
    - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
@@ -115,16 +129,3 @@ This option set proved to work well for several stackshots:
 --cutless=p20 --cutwave=p75 --cutmorph=r3,R1,Erode
 ```
 In some cases it makes sense to add `--finalblur` or `--finalblur2`. Sometimes `--darkness` is better than `--saturation`.
-
-### Aligning
-For best results the stackshot source images need to be aligned.
- - You can use tool `stackalign` to create a new folder with aligned source images.
- - imfuse has an option `--align`. However, I recommend to rather use `stackalign` so you can use the aligned images later again.
- - This needs tool [PetteriAimonen/focus-stack](https://github.com/PetteriAimonen/focus-stack).
-
-### Cropping
-It can take a lot of time to find the best option set.
- - To speed this up, I recommend to work with a cropped part of the source images first.
- - First run with option `--background=enfuse` to estimate which parts of the image might be difficult.
- - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
- - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
