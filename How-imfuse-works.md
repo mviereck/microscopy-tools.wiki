@@ -14,32 +14,35 @@ For best results the stackshot source images need to be aligned.
  - This needs tool [PetteriAimonen/focus-stack](https://github.com/PetteriAimonen/focus-stack).
 
 ### Cropping
-It can take a lot of time to find the best option set.
- - To speed this up, I recommend to work with a cropped part of the source images first.
+It can take a lot of time to find the best option set. To speed this up, I recommend to work with a cropped part of the source images first.
  - First run with option `--background=enfuse` to estimate which parts of the image might be difficult.
  - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
  - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
 
 ## Step 0: Cache and preview
 
- - Option `-C`, `--cache` stores the generated mask files in cache folder `./cache.imfuse`. 
+ - Option `-C`, `--cache` stores the generated mask files in cache folder `~/.cache/imfuse`. 
    - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
-   - Remember to remove the cache folder once you are done. It can grow really big.
-   - `imfuse --rmcache` will remove all imfuse cache folder below current working directory.
+     - imfuse applies the options in several steps. 
+       - If you change an option of one step, the affected step and all following steps will have to run.
+       - Changing an option in a late step (like the `--final*` options) is cheap and fast.
+       - Changing `--background` in step 1 is cheap, too, because it does not affect mask generation.
    - The default file format to store in cache is `mpc`, that is optimized for fast writing and reading by ImageMagick.
      However, it needs a lot of disk space. In case you run out of disk space, use slower but smaller compressed `tif` with option `--maskformat=tif`.
+   - For best performance the cache should be on an SSD hard drive.
+   - `imfuse --rmcache` cleans the imfuse cache. It can grow really big. The current cache size is shown after each run of imfuse.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
  - Option `-X` additionally stores the final mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
 
 I almost always run imfuse with options `-CVWX`.
 
-## Step 1: Color space
+## Step 1: Background
 
-The color space in which the masks will be calculated. 
- - Default color space is `sRGB`.
- - Normally you don't need to adjust this.
- - An interesting colorspace is `CMYK` that adds a black channel with effects similar to option `--darkness`.
+You can create a background image on which the result image will be painted on.
+ - Some backgrounds of interest: `enfuse`, `wave`, `overlay`.
+ - Example: `--bg=enfuse`.
+ - You can as well use the background option only without all other steps.
 
 ## Step 2: Basic mask generation
 
@@ -106,13 +109,6 @@ This step mostly serves to change the background to a nice bokeh.
        `--finalthreshold` helps here to see which areas will be blurred.
    - Set a sigma argument for strength of blur.
    - Different and less invasive is `--finalblur2` that blurs low contrast areas more than strong contrast areas.
-
-## Step 6: Background image
-
-You can create a background image on which the result image will be painted on.
- - Some backgrounds of interest: `enfuse`, `wave`, `overlay`.
- - Example: `--bg=enfuse`.
- - You can as well use the background option only without all other steps.
 
 ## Examples
 
