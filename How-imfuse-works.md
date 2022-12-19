@@ -118,7 +118,7 @@ You might try out the shown option sets and adjust them to your own stackshot.
  - The radius of `--cutmorph` often needs to be adjusted.
  - Options `--darkness` `--saturation` sometimes need an adjusted weight.
 
-This option set proved to work well for several stackshots:
+This option set proved to work well for several macro stackshots:
 ```
 --blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --saturation=w25,level \
 --maskwave=p5 --maskstat=r6,Mean --masklevel=t5 \
