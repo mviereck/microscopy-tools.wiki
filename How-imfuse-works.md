@@ -21,6 +21,7 @@ It can take a lot of time to find the best option set. To speed this up, I recom
  - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
 
 ## Step 0: Cache and preview
+I almost always run imfuse with options `-CVWX`.
 
  - Option `-C`, `--cache` stores the generated mask files in cache folder `~/.cache/imfuse`. 
    - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
@@ -35,8 +36,6 @@ It can take a lot of time to find the best option set. To speed this up, I recom
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
  - Option `-X` additionally stores the final mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
-
-I almost always run imfuse with options `-CVWX`.
 
 ## Step 1: Background
 
