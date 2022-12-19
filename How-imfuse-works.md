@@ -12,6 +12,7 @@ For best results the stackshot source images need to be aligned.
  - You can use tool `stackalign` to create a new folder with aligned source images.
  - imfuse has an option `--align`. However, I recommend to rather use `stackalign` so you can use the aligned images later again.
  - This needs tool [PetteriAimonen/focus-stack](https://github.com/PetteriAimonen/focus-stack).
+ - Another aligning tool is [`align_image_stack`](https://wiki.panotools.org/Align_image_stack) from panorama / hugin tools.
 
 ### Cropping
 It can take a lot of time to find the best option set. To speed this up, I recommend to work with a cropped part of the source images first.
