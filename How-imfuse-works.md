@@ -20,7 +20,7 @@ It can take a lot of time to find the best option set. To speed this up, I recom
  - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
  - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
 
-## Step 0: Cache and preview
+## Cache and preview
 I almost always run imfuse with options `-CVWX`.
 
  - Option `-C`, `--cache` stores the generated mask files in cache folder `~/.cache/imfuse`. 
