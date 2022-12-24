@@ -19,7 +19,7 @@
 ## ant #3
 ```
 --wavelet=p5 \
---maskwave=p50 --maskblur=s2 --maskstat=r6,Mean --maskmorph=r4,R4,Close \
+--maskwave=p50 --maskblur=s2 --maskstat=r6,Mean --maskmorph=r4,R4,Close --masklevel=off \
 --cutless=p7 \
 --finalthreshold=s0,t5 \
 --bg=enfuse
