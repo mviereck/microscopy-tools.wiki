@@ -19,7 +19,7 @@
 
 ## Sloe bug #3
 ```
---blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --saturation=w25,level=no \
+--blur=s0.3,S0.6 --blur=s1,S2 --blur=s2,S3 --saturation=w25 \
 --maskwave=p5 --maskstat=r6,Mean --masklevel=t5 \
 --cutless=p20 --cutwave=p75 --cutmorph=r3,R1,Erode \
 --finalblur=s5,S2,t20
