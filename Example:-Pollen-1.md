@@ -29,3 +29,9 @@
 --finalblur=s5,S2,t85 --finalsharpen=s1 --finalgamma
 ```
 ![--blur=s0.75,S1.2 --maskstat=r5,Gradient --masklevel=t5 --finalblur=s5,S2,t85 --finalsharpen=s1 --finalgamma](https://github.com/mviereck/microscopy-tools/raw/images/pollen01_d3f3b9_54564d--blur%3Ds0.75%2CS1.2--maskstat%3Dr5%2CGradient--masklevel%3Dt5--finalblur%3Ds5%2CS2%2Ct85--finalsharpen%3Ds1--finalgamma.result.png)
+
+## Pollen 1 #5
+```
+--blur=s0.3,S
+```
+![--blur=s0.3,S](https://github.com/mviereck/microscopy-tools/raw/images/pollen01_d3f3b9_0a385e--blur%3Ds0.3%2CS0.48--masklevel%3Dt5.result.png)
