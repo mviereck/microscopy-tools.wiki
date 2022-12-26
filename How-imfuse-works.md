@@ -17,8 +17,8 @@ For best results the stackshot source images need to be aligned.
 ### Cropping
 It can take a lot of time to find the best option set. To speed this up, I recommend to work with a cropped part of the source images first.
  - First run with option `--background=enfuse` to estimate which parts of the image might be difficult.
- - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
- - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
+ - Use tool `stackprepare` with option `--crop` or `--shave` to get a chosen part of the aligned source images.
+ - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option set on the full-sized aligned source images.
 
 ## Cache, preview and file name
 I almost always run imfuse with options `-CVWXL`.
