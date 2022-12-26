@@ -20,8 +20,8 @@ It can take a lot of time to find the best option set. To speed this up, I recom
  - Use tool `stackprepare` with option `--crop` to get a chosen part of the aligned source images.
  - Run imfuse with the cropped images and several option sets until you find one that suits well. Than run with same option on the full-sized aligned source images.
 
-## Cache and preview
-I almost always run imfuse with options `-CVWX`.
+## Cache, preview and file name
+I almost always run imfuse with options `-CVWXL`.
 
  - Option `-C`, `--cache` stores the generated mask files in cache folder `~/.cache/imfuse`. 
    - In case you change options to optimize the results, imfuse will re-use the cache files whenever possible. This makes it faster.
@@ -36,6 +36,9 @@ I almost always run imfuse with options `-CVWX`.
  - Option `-V` will show you intermediate results in image viewer `geeqie`. However, this will slow down imfuse.
  - Option `-W` will show the result image in image viewer `feh`.
  - Option `-X` additionally stores the final mask and a depth map. They are shown in `feh`, too, and help to analyze the result.
+ - The file name of imfuse by default consists of two numbers, the first one a shorted md5sum of the source images, the second one a shortened md5sum from the given options. This gives a unique file name and sorts images of same source together.
+   - The options are stored as exif meta data in the image and can be seen with `exiftool -ImageDescription IMAGENAME`.
+   - With option `-L`, `--longname` the options are added to the file name.
 
 ## Step 1: Background
 
