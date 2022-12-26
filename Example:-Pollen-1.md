@@ -32,6 +32,6 @@
 
 ## Pollen 1 #5
 ```
---blur=s0.3,S
+--blur=s0.3,S0.48
 ```
 ![--blur=s0.3,S](https://github.com/mviereck/microscopy-tools/raw/images/pollen01_d3f3b9_0a385e--blur%3Ds0.3%2CS0.48--masklevel%3Dt5.result.png)
