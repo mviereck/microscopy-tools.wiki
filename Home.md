@@ -1,4 +1,4 @@
-# microscopy-tools wiki!
+# microscopy tools wiki
 
  - [How imfuse works](https://github.com/mviereck/microscopy-tools/wiki/How-imfuse-works)
 
