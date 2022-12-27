@@ -46,18 +46,20 @@ You can create a background image on which the result image will be painted on.
  - Some backgrounds of interest: `enfuse`, `wave`, `overlay`.
  - Example: `--bg=enfuse`.
  - You can as well use the background option only without all other steps.
+ - The background will be visible in the result only if the result is partially (semi-)transparent. 
+   - This can happen e.g. with options `--cutalpha`, `finalalpha`, `--finalthreshold`.
 
 ## Step 2: Basic mask generation
 
 imfuse provides a lot of options to generate masks from the source images.
  - The order of the mask generating options does not matter.
- - Most mask generating options detect sharp edges in the source images. The idea is that only areas in focus will show sharp edges.
+ - Most mask generating options detect contrast edges in the source images. The idea is that only areas in focus will show sharp edges.
    - Most used by myself: `--statistic`, `--blur` with two sigma arguments, `--morphology`, `--wavelet`.
    - Some mask generators accept arguments for radius, sigma or percent.
      - Think of radius and sigma as of brush sizes.
      - Low values for radius or sigma show more detail and cause noise.
      - High values for radius or sigma show more contrast, less noise and less detail.
-     - Examples: `--statistic=r4`, `--blur=s1,S2`
+     - Examples: `--statistic=r4`, `--blur=s0.75,S1.2`
  - Some mask generating options provide color space channels or image comparisons.
    - Often useful example: `--darkness=w10`
 
@@ -69,9 +71,9 @@ The masks generated in step 2 are merged together into one mask.
  - The merged mask can be adjusted with the `--mask*` options.
    - The order of the `--mask*` option matters. Each one will process the result of the previous one.
    - The `--mask*` options have default values that might be entirely useless depending on the overall setup.
-   - If you use some of `--maskblur`, `--maskwave` or `--maskstat`, use also `--masklevel` finally to stretch the mask to a 0..100% spectrum again. This helps in step 4 to have full range percent values.
+   - Option `--masklevel` is enabled by default and always executed at last to stretch the masks to a 0..100% spectrum again. This helps in step 4 to have full range percent values.
    - Examples:
-     - Reduce noise with `--maskmorph=smooth`.
+     - Reduce noise and close gaps with `--maskwave=p100`.
      - Close gaps with `--maskmorph=close,r2,R2`.
      - Enhance contrast and close gaps with `--maskblur`. However, this can strengthen noise, too. Maybe rather use `--cutblur` later.
 
