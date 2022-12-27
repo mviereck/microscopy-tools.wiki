@@ -3,3 +3,4 @@
  - [Example: ant](https://github.com/mviereck/microscopy-tools/wiki/Example:-ant)
  - [Example: sloe bug](https://github.com/mviereck/microscopy-tools/wiki/Example:-Sloe-bug)
  - [Example: Pollen 1](https://github.com/mviereck/microscopy-tools/wiki/Example:-Pollen-1)
+ - [Example: Pollen 2](https://github.com/mviereck/microscopy-tools/wiki/Example:-Pollen-2)
