@@ -31,3 +31,11 @@ wavelet=p10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --fi
 ![--blur=s2,S3.2 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t3
 ](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_c45760--blur%3Ds2%2CS3.2--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
 [Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_c45760--blur%3Ds2%2CS3.2--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
+
+## Pollen 2 #5
+```
+--blur=s2,S3.2 --wavelet=p10 --statistic=r10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t7
+```
+This example combines the masks of the previous three examples to get the best of all of them.
+![--blur=s2,S3.2 --wavelet=p10 --statistic=r10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t7](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_9b4f91--blur%3Ds2%2CS3.2--wavelet%3Dp10--statistic%3Dr10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct7.result.png)
+[Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_9b4f91--blur%3Ds2%2CS3.2--wavelet%3Dp10--statistic%3Dr10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct7.result.png)
