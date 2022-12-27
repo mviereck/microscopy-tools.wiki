@@ -90,7 +90,7 @@ Each source image will be compared with its according mask to decide which parts
  - The masks might have major gaps where no sharp edge was found. Also it might look rough.
    - Use option `--cutwave` to soften the cut. This also closes some gaps. The percent argument adjusts the overall softness.
    - `--cutblur` softens the cut in another way than `--cutwave` and can also close some gaps.
- - Further `--cut*` options are available. The order matters. Always use `--cutless` first.
+ - Further `--cut*` options are available. The order matters. Always use `--cutless` first if it is needed.
    - A quite useful one is `--cutalpha` that makes the cuts semitransparent according to the mask.
      - Use `--cutbg` before `--cutalpha` to fill the background.
    - Scissors: Options `--cutmorph=dilate`, `--cutthreshold` and `--cutmax` can serve as scissors to cut of borders or parts of the cut mask.
@@ -103,13 +103,14 @@ This step mostly serves to change the background to a nice bokeh.
  - Some `--final*` options create transparency. 
    - The result image might be already partially transparent.
    - You can turn off transparency with `--finalalpha=off`.
-   - Transparent results can be painted on a background in step 6.
+   - Transparent results can be painted on a background of step 1.
  - You can make the result transparent according to the final mask.
    - `--finalalpha` will make weak areas very transparent, but strong areas less transparent.
+     - `--cutalpha` might give better results than `--finalalpha`.
  - You can cut off weak areas with `--finalthreshold`. The cut off areas will be transparent.
    - Adjust the percent argument until all and only weak areas are cut off.
    - Add a sigma argument for a soft cut border.
-     - The result of `--finalthreshold` can be painted on a background image in step 6.
+     - The result of `--finalthreshold` can be painted on a background image of step 1.
  - You can blur the background with `--finalblur`.
    - Use a percent value to tell how much of weak area should be blurred. 
      - Find out a useful percent value with `--finalthreshold` and drop `--finalthreshold` afterwards.
