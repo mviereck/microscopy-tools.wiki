@@ -69,8 +69,9 @@ The masks generated in step 2 are merged together into one mask.
  - The masks contribute to the merged mask according to their weight given mit argument `w`.
    - If argument `w` is not given, the weights will be calculated automatically to give each mask the same weight.
  - The merged mask can be adjusted with the `--mask*` options.
+   - The `--mask*` options in general serve to connect the detected contrast edges to also get unsharp areas in between that are likely in focus, too. I call those areas `gaps`.
    - The order of the `--mask*` option matters. Each one will process the result of the previous one.
-   - The `--mask*` options have default values that might be entirely useless depending on the overall setup.
+   - The `--mask*` options have default values that might be entirely useless depending on the overall setup. Try different values for the arguments.
    - Option `--masklevel` is enabled by default and always executed at last to stretch the masks to a 0..100% spectrum again. This helps in step 4 to have full range percent values.
    - Examples:
      - Reduce noise and close gaps with `--maskwave=p100`.
@@ -87,12 +88,13 @@ Each source image will be compared with its according mask to decide which parts
      - If the foreground objects are not complete, use a lower percent value for `--cutless`.
      - If undesired unsharp areas appear due to `--cutless`, use a higher percent value for `--cutless`.
  - The masks might have major gaps where no sharp edge was found. Also it might look rough.
-   - Use option `--cutwave` to soften the cut. This also closes some gaps.
+   - Use option `--cutwave` to soften the cut. This also closes some gaps. The percent argument adjusts the overall softness.
    - `--cutblur` softens the cut in another way than `--cutwave` and can also close some gaps.
  - Further `--cut*` options are available. The order matters. Always use `--cutless` first.
+   - A quite useful one is `--cutalpha` that makes the cuts semitransparent according to the mask.
+     - Use `--cutbg` before `--cutalpha` to fill the background.
    - Scissors: Options `--cutmorph=dilate`, `--cutthreshold` and `--cutmax` can serve as scissors to cut of borders or parts of the cut mask.
      However, none of them works really great.
-     - Using `--cutbg` before preserves the cut off parts and creates a background image. 
 
 ## Step 5: Post processing the overall sharp image
 
