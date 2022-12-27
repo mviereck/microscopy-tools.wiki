@@ -8,15 +8,26 @@ The result images are larger than displayed by github. Download them for full re
 --bg=enfuse
 ```
 ![--bg=enfuse](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_eec695--bg%3Denfuse.result.png)
+[Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_eec695--bg%3Denfuse.result.png)
 
 ## Pollen 2 #2
 ```
 --statistic=r10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t20
 ```
 ![--statistic=r10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t20](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_514007--statistic%3Dr10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct20.result.png)
+[Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_514007--statistic%3Dr10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct20.result.png)
 
-## Pollen #3
+## Pollen 2 #3
 ```
 wavelet=p10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t3
 ```
 ![wavelet=p10 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t3](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_f10ffd--wavelet%3Dp10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
+[Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_f10ffd--wavelet%3Dp10--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
+
+## Pollen 2 #4
+```
+--blur=s2,S3.2 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t3
+```
+![--blur=s2,S3.2 --maskwave=p100 --masklevel=t5 --cutwave=p25 --cutbg --cutalpha --finalblur=s5,S2,t3
+](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_c45760--blur%3Ds2%2CS3.2--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
+[Download](https://github.com/mviereck/microscopy-tools/raw/images/4fe5c2_c45760--blur%3Ds2%2CS3.2--maskwave%3Dp100--masklevel%3Dt5--cutwave%3Dp25--cutbg--cutalpha--finalblur%3Ds5%2CS2%2Ct3.result.png)
