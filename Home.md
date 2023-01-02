@@ -4,6 +4,7 @@
 
 ## Macro stackshot examples
  - [Example: ant](https://github.com/mviereck/microscopy-tools/wiki/Example:-ant)
+ - [Example: yellow fly](https://github.com/mviereck/microscopy-tools/wiki/Example:-Yellow-fly)
  - [Example: sloe bug](https://github.com/mviereck/microscopy-tools/wiki/Example:-Sloe-bug)
 
 ## Micro stackshot examples
