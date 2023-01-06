@@ -1,3 +1,6 @@
+_This page is out of date._
+_Please check out the new guidance at https://github.com/mviereck/microscopy-tools/wiki/How-imfuse-works_
+
 ## Prerequisite: Align images
 Use already aligned stack images for `imfuse`.
 - `stackfuser` provides some options to align images.
