@@ -46,3 +46,12 @@
 --maskmorph=r2,R2,Close --maskblur=s2 --masklevel=t5 \
 --cutless=p20 --cutwave=p75 --cutblur=s2 --cutmorph=r3,R1,Erode \
 --finalblur2=r10,R1,t45](https://github.com/mviereck/microscopy-tools/blob/images/ant05.jpg?raw=true)
+
+## ant #6
+```
+--fft=r11,R13,s5,p0 --darkness=w25 \
+--maskmorph=r5,R5,Close --maskblur=s3 --maskwave=p100 --masklevel=t5 \
+--cutless=p23 --cutwave=p100 \
+--finalblur=s5,S2,t50
+```
+![--fft=r11,R13,s5,p0 --darkness=w25 --maskmorph=r5,R5,Close --maskblur=s3 --maskwave=p100 --masklevel=t5 --cutless=p23 --cutwave=p100 --finalblur=s5,S2,t50](https://github.com/mviereck/microscopy-tools/blob/images/211cbf_50e9d5--fft=r11,R13,s5,p0--darkness=w25--maskmorph=r5,R5,Close--maskblur=s3--maskwave=p100--masklevel=t5--cutless=p23--cutwave=p100--finalblur=s5,S2,t50.result.jpg?raw=true)
